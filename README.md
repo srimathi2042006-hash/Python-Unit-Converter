@@ -71,7 +71,7 @@ Miles: 6.21
 
 ## Author
 
-Srimathi
+S.Srimathi
 
 ## Project Name
 
